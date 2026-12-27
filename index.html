@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Study Buddy | Upload your notes. Understand everything.</title>
+  <meta name="description" content="Turn your own notes into summaries, flashcards, mindmaps, tests and answers with citations.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@6.0.0/opsz.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/figtree@6.0.0/index.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/shared/theme.js"></script>
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body class="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="page">
+  <header class="site-head">
+    <a class="logo" href="index.html" aria-label="Study Buddy home"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="logo-name">Study Buddy</span></a>
+    <nav aria-label="On this page"><a href="#features">Features</a><a href="#how">How it works</a><a href="#citations">Citations</a></nav>
+    <button type="button" class="icon-btn" id="motion-toggle" hidden></button>
+    <button type="button" class="crawl-btn" data-crawl-toggle><span data-icon="scan-text"></span><span>Crawling</span></button>
+    <a class="btn btn-small btn-quiet" href="pages/dashboard.html">Open the app</a>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-name">Study Buddy</p>
+        <h1 id="hero-title"><span>Upload your notes.</span> <span>Understand everything.</span></h1>
+        <p class="hero-line">Turn one document into a summary, flashcards, a mindmap and answers you can check.</p>
+        <div class="btn-row"><a class="btn btn-main" href="pages/library.html"><span data-icon="upload"></span>Upload a document</a><a class="btn btn-quiet" href="#how">See how it works</a></div>
+      </div>
+      <div class="hero-stage">
+        <svg id="hero-art" class="hero-art" viewBox="0 0 610 604" role="img" aria-label="Illustration: a page of notes splits into chunks, which become a summary, a flashcard and a mindmap.">
+          <g id="h-page"><rect x="14" y="92" width="226" height="408" rx="8" style="fill:var(--paper)"/><g fill="none" stroke-opacity=".28" stroke-width="1.5" stroke-dasharray="5 5" style="stroke:var(--ink)"><rect x="32" y="108" width="190" height="56" rx="5"/><rect x="32" y="172" width="190" height="56" rx="5"/><rect x="32" y="236" width="190" height="56" rx="5"/><rect x="32" y="300" width="190" height="56" rx="5"/><rect x="32" y="364" width="190" height="56" rx="5"/><rect x="32" y="428" width="190" height="56" rx="5"/></g></g>
+          <g class="h-ghosts"><rect x="290" y="8" width="312" height="172" rx="12"/><rect x="330" y="196" width="246" height="156" rx="12"/><rect x="262" y="368" width="340" height="228" rx="12"/></g>
+          <g class="h-out" id="out-0"><rect x="290" y="8" width="312" height="172" rx="12" style="fill:var(--coral)"/>
+            <text x="312" y="45" class="h-label">Summary</text>
+            <g class="h-part"><text x="312" y="80" class="h-body">Cells break down glucose</text></g><g class="h-part"><text x="312" y="105" class="h-body">to store energy as ATP.</text></g>
+            <g class="h-part"><rect x="312" y="126" width="84" height="34" rx="6" style="fill:var(--ink)"/><text x="354" y="149" class="h-chip">glucose</text></g>
+            <g class="h-part"><rect x="404" y="126" width="54" height="34" rx="6" style="fill:var(--ink)"/><text x="431" y="149" class="h-chip">ATP</text></g>
+            <g class="h-part"><rect x="466" y="126" width="82" height="34" rx="6" style="fill:var(--ink)"/><text x="507" y="149" class="h-chip">oxygen</text></g></g>
+          <g class="h-out" id="out-1"><g id="card-flip"><rect x="330" y="196" width="246" height="156" rx="12" style="fill:var(--marigold)"/>
+            <g id="card-front"><text x="352" y="232" class="h-label">Flashcard</text><text x="352" y="284" class="h-body">Where does the</text><text x="352" y="310" class="h-body">Krebs cycle happen?</text></g>
+            <g id="card-back" opacity="0"><text x="352" y="232" class="h-label">Answer</text><text x="352" y="284" class="h-body">In the matrix of the</text><text x="352" y="310" class="h-body">mitochondria.</text></g></g></g>
+          <g class="h-out" id="out-2"><rect x="262" y="368" width="340" height="228" rx="12" style="fill:var(--pink)"/>
+            <text x="284" y="405" class="h-label">Mindmap</text>
+            <g fill="none" stroke-width="3.5" style="stroke:var(--ink)"><path class="h-branch" pathLength="1" d="M400 492C428 492 420 426 450 426"/><path class="h-branch" pathLength="1" d="M400 492H450"/><path class="h-branch" pathLength="1" d="M400 492C428 492 420 558 450 558"/></g>
+            <g class="h-part"><rect x="280" y="470" width="124" height="44" rx="22" style="fill:var(--ink)"/><text x="342" y="498" class="h-chip">Respiration</text></g>
+            <g class="h-part"><rect x="448" y="406" width="136" height="40" rx="20" style="fill:var(--paper)"/><text x="516" y="432" class="h-node">Glycolysis</text></g>
+            <g class="h-part"><rect x="448" y="472" width="136" height="40" rx="20" style="fill:var(--paper)"/><text x="516" y="498" class="h-node">Krebs cycle</text></g>
+            <g class="h-part"><rect x="448" y="538" width="136" height="40" rx="20" style="fill:var(--paper)"/><text x="516" y="564" class="h-node">ATP</text></g></g>
+          <g class="h-chunk" id="chunk-0"><rect class="h-chunk-bg" x="-95" y="-28" width="190" height="56" rx="5" fill="#E7E2D3"/><rect class="h-tint" x="-95" y="-28" width="190" height="56" rx="5" style="fill:var(--coral)"/><g style="fill:var(--ink)"><text x="-83" y="-4" class="h-title">Cell respiration</text><rect x="-83" y="8" width="110" height="7" rx="2"/></g></g><g class="h-chunk" id="chunk-1"><rect class="h-chunk-bg" x="-95" y="-28" width="190" height="56" rx="5" fill="#E7E2D3"/><rect class="h-tint" x="-95" y="-28" width="190" height="56" rx="5" style="fill:var(--marigold)"/><g style="fill:var(--ink)"><rect x="-83" y="-15" width="158" height="7" rx="2"/><rect x="-83" y="-2" width="128" height="7" rx="2"/><rect x="-83" y="11" width="98" height="7" rx="2"/></g></g><g class="h-chunk" id="chunk-2"><rect class="h-chunk-bg" x="-95" y="-28" width="190" height="56" rx="5" fill="#E7E2D3"/><rect class="h-tint" x="-95" y="-28" width="190" height="56" rx="5" style="fill:var(--pink)"/><g style="fill:var(--ink)"><rect x="-83" y="-15" width="140" height="7" rx="2"/><rect x="-83" y="-2" width="152" height="7" rx="2"/><rect x="-83" y="11" width="80" height="7" rx="2"/></g></g><g class="h-chunk" id="chunk-3"><rect class="h-chunk-bg" x="-95" y="-28" width="190" height="56" rx="5" fill="#E7E2D3"/><rect class="h-tint" x="-95" y="-28" width="190" height="56" rx="5" style="fill:var(--coral)"/><g style="fill:var(--ink)"><rect x="-83" y="-15" width="156" height="7" rx="2"/><rect x="-83" y="-2" width="96" height="7" rx="2"/><rect x="-83" y="11" width="96" height="7" rx="2"/></g></g><g class="h-chunk" id="chunk-4"><rect class="h-chunk-bg" x="-95" y="-28" width="190" height="56" rx="5" fill="#E7E2D3"/><rect class="h-tint" x="-95" y="-28" width="190" height="56" rx="5" style="fill:var(--pink)"/><g style="fill:var(--ink)"><rect x="-83" y="-15" width="148" height="7" rx="2"/><rect x="-83" y="-2" width="134" height="7" rx="2"/><rect x="-83" y="11" width="88" height="7" rx="2"/></g></g><g class="h-chunk" id="chunk-5"><rect class="h-chunk-bg" x="-95" y="-28" width="190" height="56" rx="5" fill="#E7E2D3"/><rect class="h-tint" x="-95" y="-28" width="190" height="56" rx="5" style="fill:var(--marigold)"/><g style="fill:var(--ink)"><rect x="-83" y="-15" width="160" height="7" rx="2"/><rect x="-83" y="-2" width="84" height="7" rx="2"/><rect x="-83" y="11" width="100" height="7" rx="2"/></g></g>
+          <rect id="h-scan" x="4" y="-3" width="246" height="6" rx="3" opacity="0" style="fill:var(--sky)"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="section-head"><h2 id="features-title">One document, thirteen ways in</h2>
+        <p>Study Buddy is being built one feature at a time. Each block opens its page, and a page that is not ready yet says so.</p></div>
+      <div class="tiles">
+        <a class="tile t-library c-sky" href="pages/library.html"><span class="tile-text"><strong>Library</strong><span>Add your notes once. Every tool works from the same document.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 150"><g class="a-drop"><path d="M84 12h54l22 22v78H84z" style="fill:var(--paper)"/><path d="M138 12v22h22z" style="fill:var(--ink)"/><path d="M98 52h48M98 66h48M98 80h30" stroke-width="5" style="stroke:var(--ink)"/></g><path d="M20 92h50l12 22h76l12-22h50v50H20z" style="fill:var(--ink)"/></svg></span></a>
+        <a class="tile t-summary c-coral" href="pages/summary.html"><span class="tile-text"><strong>Summary</strong><span>The main points and keywords, without the padding.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 270 196"><path d="M6 0h258v196H6z" style="fill:var(--paper)"/><rect class="a-dim" x="30" y="26" width="190" height="8" style="fill:var(--ink)"/><rect class="a-mark" style="fill:var(--coral);--i:1" x="24" y="41" width="182" height="18"/><rect class="" x="30" y="46" width="170" height="8" style="fill:var(--ink)"/><rect class="a-dim" x="30" y="66" width="200" height="8" style="fill:var(--ink)"/><rect class="a-dim" x="30" y="86" width="150" height="8" style="fill:var(--ink)"/><rect class="a-mark" style="fill:var(--coral);--i:4" x="24" y="101" width="198" height="18"/><rect class="" x="30" y="106" width="186" height="8" style="fill:var(--ink)"/><rect class="a-dim" x="30" y="126" width="196" height="8" style="fill:var(--ink)"/><rect class="a-mark" style="fill:var(--coral);--i:6" x="24" y="141" width="152" height="18"/><rect class="" x="30" y="146" width="140" height="8" style="fill:var(--ink)"/><rect class="a-dim" x="30" y="166" width="176" height="8" style="fill:var(--ink)"/></svg></span></a>
+        <a class="tile t-flashcards c-marigold" href="pages/flashcards.html"><span class="tile-text"><strong>Flashcards</strong><span>Turn facts into cards, then flip until they stick.</span></span><span class="tile-art" aria-hidden="true"><span class="deck"><i></i><i></i><span class="deck-card"><b>What is osmosis?</b><b>Water moving through a membrane</b></span></span></span></a>
+        <a class="tile t-mindmap c-pink" href="pages/mindmap.html"><span class="tile-text"><strong>Mindmap</strong><span>See how the topics in your notes connect.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 366 200"><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:0" d="M180 100C240.0 100 240.0 32 300 32" fill="none" stroke-width="4"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:1" d="M180 100C249.0 100 249.0 100 318 100" fill="none" stroke-width="4"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:2" d="M180 100C238.0 100 238.0 168 296 168" fill="none" stroke-width="4"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:3" d="M180 100C119.0 100 119.0 52 58 52" fill="none" stroke-width="4"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:4" d="M180 100C121.0 100 121.0 150 62 150" fill="none" stroke-width="4"/><g class="a-pop" style="--i:0"><rect x="258.0" y="14" width="84" height="36" rx="18" style="fill:var(--paper)"/><text x="300" y="37" text-anchor="middle">Light</text></g><g class="a-pop" style="--i:1"><rect x="276.0" y="82" width="84" height="36" rx="18" style="fill:var(--paper)"/><text x="318" y="105" text-anchor="middle">Water</text></g><g class="a-pop" style="--i:2"><rect x="248.0" y="150" width="96" height="36" rx="18" style="fill:var(--paper)"/><text x="296" y="173" text-anchor="middle">Glucose</text></g><g class="a-pop" style="--i:3"><rect x="2.0" y="34" width="112" height="36" rx="18" style="fill:var(--paper)"/><text x="58" y="57" text-anchor="middle">Chlorophyll</text></g><g class="a-pop" style="--i:4"><rect x="20.0" y="132" width="84" height="36" rx="18" style="fill:var(--paper)"/><text x="62" y="155" text-anchor="middle">Oxygen</text></g><rect x="114" y="76" width="132" height="48" rx="24" style="fill:var(--ink)"/><text x="180" y="106" text-anchor="middle" style="fill:var(--paper)">Photosynthesis</text></svg></span></a>
+        <a class="tile t-crawling c-sky" href="pages/crawling.html"><span class="tile-text"><strong>Crawling</strong><span>Watch the text being read, line by line.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 160 120"><path d="M4 0h152v120H4z" style="fill:var(--paper)"/><rect class="a-read" style="fill:var(--ink);--i:0" x="16" y="16" width="128" height="9"/><rect class="a-read" style="fill:var(--ink);--i:1" x="16" y="36" width="112" height="9"/><rect class="a-read" style="fill:var(--ink);--i:2" x="16" y="56" width="134" height="9"/><rect class="a-read" style="fill:var(--ink);--i:3" x="16" y="76" width="92" height="9"/><rect class="a-read" style="fill:var(--ink);--i:4" x="16" y="96" width="120" height="9"/><rect class="a-scan" x="0" y="6" width="160" height="6" style="fill:var(--ink)"/></svg></span></a>
+        <a class="tile t-slides c-coral" href="pages/slides.html"><span class="tile-text"><strong>Slides</strong><span>A clear deck from a long chapter.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 180 170"><rect x="30" y="8" width="120" height="70" opacity=".35" style="fill:var(--ink)"/><rect x="18" y="26" width="144" height="84" style="fill:var(--ink)"/><g class="a-slide"><rect x="4" y="48" width="172" height="112" style="fill:var(--paper)"/><rect x="20" y="66" width="92" height="14" style="fill:var(--ink)"/><rect class="a-bar" style="fill:var(--coral);--i:0" x="20" y="116" width="20" height="28"/><rect class="a-bar" style="fill:var(--coral);--i:1" x="48" y="102" width="20" height="42"/><rect class="a-bar" style="fill:var(--coral);--i:2" x="76" y="92" width="20" height="52"/><path d="M116 100h44M116 116h44M116 132h28" stroke-width="6" style="stroke:var(--ink)"/></g></svg></span></a>
+        <a class="tile t-chatbot c-mint" href="pages/chatbot.html"><span class="tile-text"><strong>Chatbot</strong><span>Ask your notes a question. The answer shows its page.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 400 210"><g class="a-q"><path d="M150 6h244v52H166l-16 14z" style="fill:var(--ink)"/><text x="176" y="38" style="fill:var(--paper)">Why do leaves look green?</text></g><g class="a-a"><path d="M6 86h300v96H22L6 200z" style="fill:var(--paper)"/><text x="26" y="117">Chlorophyll reflects green</text><text x="26" y="139">light instead of absorbing it.</text><rect x="26" y="150" width="68" height="24" rx="4" style="fill:var(--mint)"/><text x="60" y="167" text-anchor="middle" class="sm">Page 3</text></g></svg></span></a>
+        <a class="tile t-tests c-marigold" href="pages/tests.html"><span class="tile-text"><strong>Tests</strong><span>Quizzes that adjust to how you answer.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 180 160"><rect x="4" y="8" width="172" height="42" rx="6" style="fill:var(--paper)"/><circle cx="26" cy="29" r="9" fill="none" stroke-width="3" style="stroke:var(--ink)"/><rect x="48" y="25" width="92" height="8" style="fill:var(--ink)"/><rect x="4" y="60" width="172" height="42" rx="6" style="fill:var(--paper)"/><circle cx="26" cy="81" r="9" fill="none" stroke-width="3" style="stroke:var(--ink)"/><rect x="48" y="77" width="108" height="8" style="fill:var(--ink)"/><g class="a-pick"><rect x="4" y="60" width="172" height="42" rx="6" style="fill:var(--ink)"/><path d="M17 81l7 7 13-14" fill="none" stroke-width="5" style="stroke:var(--marigold)"/><rect x="48" y="77" width="108" height="8" style="fill:var(--paper)"/></g><rect x="4" y="112" width="172" height="42" rx="6" style="fill:var(--paper)"/><circle cx="26" cy="133" r="9" fill="none" stroke-width="3" style="stroke:var(--ink)"/><rect x="48" y="129" width="74" height="8" style="fill:var(--ink)"/></svg></span></a>
+        <a class="tile t-pipeline c-sky" href="pages/pipeline.html"><span class="tile-text"><strong>Pipeline</strong><span>Follow a file through every stage.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 500 86"><path d="M40 34H460" stroke-width="4" style="stroke:var(--ink)"/><circle cx="40" cy="34" r="17" style="fill:var(--ink)"/><circle class="a-stage" style="fill:var(--paper);--i:0" cx="40" cy="34" r="8"/><text x="40" y="76" text-anchor="middle">File</text><circle cx="145" cy="34" r="17" style="fill:var(--ink)"/><circle class="a-stage" style="fill:var(--paper);--i:1" cx="145" cy="34" r="8"/><text x="145" y="76" text-anchor="middle">Text</text><circle cx="250" cy="34" r="17" style="fill:var(--ink)"/><circle class="a-stage" style="fill:var(--paper);--i:2" cx="250" cy="34" r="8"/><text x="250" y="76" text-anchor="middle">Chunks</text><circle cx="355" cy="34" r="17" style="fill:var(--ink)"/><circle class="a-stage" style="fill:var(--paper);--i:3" cx="355" cy="34" r="8"/><text x="355" y="76" text-anchor="middle">Search</text><circle cx="460" cy="34" r="17" style="fill:var(--ink)"/><circle class="a-stage" style="fill:var(--paper);--i:4" cx="460" cy="34" r="8"/><text x="460" y="76" text-anchor="middle">Answer</text><rect class="a-packet" x="29" y="23" width="22" height="22" rx="4" style="fill:var(--marigold)"/></svg></span></a>
+        <a class="tile t-rag-dashboard c-mint" href="pages/rag-dashboard.html"><span class="tile-text"><strong>RAG Dashboard</strong><span>See which passages matched, and why.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 240 150"><circle cx="30" cy="30" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="64" cy="58" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="44" cy="104" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="92" cy="24" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="196" cy="36" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="214" cy="84" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="176" cy="132" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="84" cy="136" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="150" cy="18" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="222" cy="130" r="6" opacity=".4" style="fill:var(--ink)"/><circle cx="24" cy="70" r="6" opacity=".4" style="fill:var(--ink)"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:0" d="M122 82L98 66" stroke-width="4"/><circle class="a-pop" style="fill:var(--ink);--i:0" cx="98" cy="66" r="11"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:1" d="M122 82L152 58" stroke-width="4"/><circle class="a-pop" style="fill:var(--ink);--i:1" cx="152" cy="58" r="11"/><path class="a-draw" pathLength="1" style="stroke:var(--ink);--i:2" d="M122 82L140 106" stroke-width="4"/><circle class="a-pop" style="fill:var(--ink);--i:2" cx="140" cy="106" r="11"/><rect x="111" y="71" width="22" height="22" rx="4" style="fill:var(--paper)"/></svg></span></a>
+        <a class="tile t-planner c-pink" href="pages/planner.html"><span class="tile-text"><strong>Planner</strong><span>An exam date in, a realistic timetable out.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 400 180"><text x="32" y="16" text-anchor="middle" class="sm">Mon</text><rect x="6" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><text x="88" y="16" text-anchor="middle" class="sm">Tue</text><rect x="62" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><text x="144" y="16" text-anchor="middle" class="sm">Wed</text><rect x="118" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><text x="200" y="16" text-anchor="middle" class="sm">Thu</text><rect x="174" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><text x="256" y="16" text-anchor="middle" class="sm">Fri</text><rect x="230" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><text x="312" y="16" text-anchor="middle" class="sm">Sat</text><rect x="286" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><text x="368" y="16" text-anchor="middle" class="sm">Sun</text><rect x="342" y="26" width="52" height="150" opacity=".16" style="fill:var(--ink)"/><rect class="a-pop" style="fill:var(--ink);--i:0.0" x="10" y="32" width="44" height="44" rx="4"/><rect class="a-pop" style="fill:var(--paper);--i:0.6" x="66" y="60" width="44" height="60" rx="4"/><rect class="a-pop" style="fill:var(--ink);--i:1.2" x="122" y="32" width="44" height="36" rx="4"/><rect class="a-pop" style="fill:var(--paper);--i:1.7999999999999998" x="122" y="100" width="44" height="50" rx="4"/><rect class="a-pop" style="fill:var(--ink);--i:2.4" x="178" y="74" width="44" height="44" rx="4"/><rect class="a-pop" style="fill:var(--paper);--i:3.0" x="234" y="32" width="44" height="64" rx="4"/><rect class="a-pop" style="fill:var(--ink);--i:3.5999999999999996" x="290" y="96" width="44" height="72" rx="4"/><rect class="a-pop" style="fill:var(--paper);--i:4.2" x="346" y="40" width="44" height="40" rx="4"/></svg></span></a>
+        <a class="tile t-progress c-marigold" href="pages/progress.html"><span class="tile-text"><strong>Progress</strong><span>See your scores move, and what to fix next.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 322 152"><rect class="a-bar" style="fill:var(--ink);--i:0" x="8" y="116" width="42" height="34"/><rect class="a-bar" style="fill:var(--ink);--i:1" x="60" y="98" width="42" height="52"/><rect class="a-bar" style="fill:var(--ink);--i:2" x="112" y="104" width="42" height="46"/><rect class="a-bar" style="fill:var(--ink);--i:3" x="164" y="76" width="42" height="74"/><rect class="a-bar" style="fill:var(--ink);--i:4" x="216" y="58" width="42" height="92"/><rect class="a-bar" style="fill:var(--paper);--i:5" x="268" y="32" width="42" height="118"/></svg></span></a>
+        <a class="tile t-agent c-mint" href="pages/agent.html"><span class="tile-text"><strong>AI Agent</strong><span>Give it a goal. It plans the session with you.</span></span><span class="tile-art" aria-hidden="true"><svg viewBox="0 0 230 150"><rect x="4" y="6" width="222" height="40" rx="6" style="fill:var(--paper)"/><rect x="16" y="16" width="20" height="20" rx="4" fill="none" stroke-width="3" style="stroke:var(--ink)"/><g class="a-tick" style="--i:0"><rect x="15" y="15" width="22" height="22" rx="4" style="fill:var(--ink)"/><path d="M20 26l5 5 8-10" fill="none" stroke-width="3.5" style="stroke:var(--mint)"/></g><text x="50" y="32">Read chapter 2</text><rect x="4" y="54" width="222" height="40" rx="6" style="fill:var(--paper)"/><rect x="16" y="64" width="20" height="20" rx="4" fill="none" stroke-width="3" style="stroke:var(--ink)"/><g class="a-tick" style="--i:1"><rect x="15" y="63" width="22" height="22" rx="4" style="fill:var(--ink)"/><path d="M20 74l5 5 8-10" fill="none" stroke-width="3.5" style="stroke:var(--mint)"/></g><text x="50" y="80">Make 10 cards</text><rect x="4" y="102" width="222" height="40" rx="6" style="fill:var(--paper)"/><rect x="16" y="112" width="20" height="20" rx="4" fill="none" stroke-width="3" style="stroke:var(--ink)"/><g class="a-tick" style="--i:2"><rect x="15" y="111" width="22" height="22" rx="4" style="fill:var(--ink)"/><path d="M20 122l5 5 8-10" fill="none" stroke-width="3.5" style="stroke:var(--mint)"/></g><text x="50" y="128">Test weak topics</text></svg></span></a>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How it works</h2>
+      <ol class="steps">
+        <li class="step" ><div class="step-fill c-sky"><span class="step-no" aria-hidden="true">1</span><h3>Upload</h3><p>Choose a file with your notes. It stays saved in your own browser.</p></div></li>
+        <li class="step" ><div class="step-fill c-sky"><span class="step-no" aria-hidden="true">2</span><h3>Crawl</h3><p>Study Buddy reads the text and splits it into small passages it can search.</p></div></li>
+        <li class="step" ><div class="step-fill c-coral"><span class="step-no" aria-hidden="true">3</span><h3>Understand</h3><p>Get the summary, the mindmap and answers to your questions.</p></div></li>
+        <li class="step" ><div class="step-fill c-marigold"><span class="step-no" aria-hidden="true">4</span><h3>Practise</h3><p>Use flashcards and tests, then spend time on what you missed.</p></div></li>
+      </ol>
+    </section>
+
+    <section class="cite" id="citations" aria-labelledby="cite-title">
+      <div class="cite-copy">
+        <h2 id="cite-title">Every answer shows its source</h2>
+        <p>Answers come from your file, and each one carries citations. Select a citation to see the exact passage it came from. If your notes do not cover a question, the chatbot is designed to tell you.</p>
+        <div class="cite-chat">
+          <p class="cite-q">Why do cells need oxygen?</p>
+          <p class="cite-a">Oxygen accepts electrons at the end of the electron transport chain. <button type="button" class="cite-btn" data-cite="1" aria-pressed="true" aria-label="Citation 1: show passage">1</button> Without it the chain stops, and the cell makes far less ATP. <button type="button" class="cite-btn" data-cite="2" aria-pressed="false" aria-label="Citation 2: show passage">2</button></p>
+        </div>
+        <p class="cite-note">Example written by hand from sample notes. It is not AI output.</p>
+      </div>
+      <div class="paper" id="cite-paper" aria-live="polite">
+        <p class="paper-file">biology-notes.pdf, page 4 <span>(sample)</span></p>
+        <h3>The electron transport chain</h3>
+        <p>The chain sits in the inner membrane of the mitochondrion. Electrons pass along it from one protein to the next. <mark id="cite-1" class="is-on">At the final step, oxygen accepts the electrons and combines with hydrogen ions to form water.</mark></p>
+        <p>The energy released pumps hydrogen ions across the membrane, and ATP synthase uses their return to make ATP.</p>
+        <p><mark id="cite-2">If no oxygen is present, the chain stops. The cell then relies on glycolysis, which gives a net gain of only 2 ATP per glucose.</mark></p>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div><h2 id="cta-title">Start with one document</h2><p>Pick the notes you have been putting off.</p>
+      <a class="btn btn-ink" href="pages/library.html"><span data-icon="upload"></span>Upload a document</a></div>
+      <span class="cta-art" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div><a class="logo" href="index.html" aria-label="Study Buddy home"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="logo-name">Study Buddy</span></a>
+      <p>A study website that works from your own notes. Your documents are saved in this browser.</p></div>
+    <nav aria-label="All pages" id="foot-links"></nav>
+  </footer>
+  </div>
+
+  <script src="js/shared/config.js"></script>
+  <script src="js/shared/code.js"></script>
+  <script src="js/shared/icons.js"></script>
+  <script src="js/shared/db.js"></script>
+  <script src="js/shared/ui.js"></script>
+  <script src="js/shared/ai.js"></script>
+  <script src="js/shared/events.js"></script>
+  <script src="js/shared/parser.js"></script>
+  <script src="js/shared/rag.js"></script>
+  <script src="js/shared/heavy.js"></script>
+  <script src="js/shared/picturefind.js"></script>
+  <script src="js/shared/processor.js"></script>
+  <script src="js/shared/crawl.js"></script>
+  <script src="js/shared/pictures.js"></script>
+  <script src="js/shared/codenotes.js"></script>
+  <script src="js/shared/codeview.js"></script>
+  <script src="js/shared/panel.js"></script>
+  <script src="js/shared/source.js"></script>
+  <script src="js/pages/index.js"></script>
+</body>
+</html>
